@@ -1,14 +1,3 @@
-# The Virtual Wall — list of works
-#
-# Rebuilt 29/12/2026 13:42:02.86 by rebuild-works.bat
-# One image per line. Order here is the order on the wall.
-# Lines beginning with # are ignored.
-#
-#   images/filename.jpg
-#   images/filename.jpg | Title | Artist
-#   images/filename.jpg | Title
-#
-
 images/Y56EYE56Y_result.jpg | Y56EYE56Y result
 images/THSRHFG_result.jpg | THSRHFG result
 images/TAETA_result.jpg | TAETA result
